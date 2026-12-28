@@ -12,6 +12,7 @@ Eason（广州隆安律所执业律师）自研的 WorkBuddy 销售助手技能�
 - `eason-sales-assistant-followup`：客户跟进
 - `eason-sales-assistant-identify`：客户识别
 - `eason-sales-assistant-longgame`：长期经营
+- `eason-sales-assistant-meeting`：会议 / 面谈
 - `eason-sales-assistant-motion`：提案 / 演示
 - `eason-sales-assistant-objection`：异议处理
 - `eason-sales-assistant-quote`：报价
@@ -22,13 +23,13 @@ Eason（广州隆安律所执业律师）自研的 WorkBuddy 销售助手技能�
 ### 方式一：git clone（推荐，便于后续更新）
 
 ```bash
-git clone https://github.com/easonzhangyis-coder/eason-sales-assitant.git
-cp -R eason-sales-assitant/eason-sales-assistant* ~/.workbuddy/skills/
+git clone https://github.com/easonzhangyis-coder/eason-sales-assistant.git
+cp -R eason-sales-assistant/eason-sales-assistant* ~/.workbuddy/skills/
 ```
 
 ### 方式二：下载 ZIP
 
-1. 打开 https://github.com/easonzhangyis-coder/eason-sales-assitant
+1. 打开 https://github.com/easonzhangyis-coder/eason-sales-assistant
 2. 点击 Code → Download ZIP，解压
 3. 把解压目录里的 `eason-sales-assistant*` 各文件夹整体复制到 `~/.workbuddy/skills/`
 
