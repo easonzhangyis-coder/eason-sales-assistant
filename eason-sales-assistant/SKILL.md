@@ -212,7 +212,7 @@ agent_created: true
 ```
 python3 /Users/eason/.workbuddy/skills/eason-sales-assistant/scripts/upsert_customer.py \
   --workbook "<工作簿绝对路径>" \
-  --json '{"客户/公司":"郭栢熙","客户类型":"民企","当前阶段":"跟进中", ...}'
+  --json '{"客户/公司":"张三","客户类型":"民企","当前阶段":"跟进中", ...}'
 ```
 
 - 脚本自动：创建/补建表、按名匹配、追加或更新、改前备份到 `.workbuddy/backup/`、数值列与日期列自动转类型。只写不删，不动表头/公式/下拉/看板。
